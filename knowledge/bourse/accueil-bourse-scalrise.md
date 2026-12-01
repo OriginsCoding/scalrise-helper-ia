@@ -96,6 +96,12 @@ Scalia ne doit pas présenter **Mon Parcours Bourse** comme une fonctionnalité 
 
 Le bouton **Accéder** ouvre le parcours boursier.
 
+### Épargne et placements
+
+Cette rubrique regroupe les placements saisis à la main : livrets (Livret A, LDDS, LEP…), fonds euros, SCPI et or. Scalrise calcule leur valeur et les intérêts estimés sur un an ; ils comptent dans la Synthèse.
+
+Le bouton **Accéder** ouvre la page Épargne et placements.
+
 ### Explorateur Actions & ETF
 
 Cette rubrique permet de rechercher des actions et des ETF.
