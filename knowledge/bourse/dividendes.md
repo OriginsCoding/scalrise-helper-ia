@@ -45,6 +45,19 @@ La page permet notamment de :
 
 ---
 
+# Alerte le jour du versement
+
+Le jour où un dividende est versé sur une action détenue, Scalrise prévient automatiquement, le matin :
+
+- une notification dans la cloche, envoyée aussi sur le téléphone si les notifications de l'application sont activées ;
+- un email qui récapitule les dividendes du jour, le nombre d'actions et le montant encaissé.
+
+Une action compte si elle a été achetée avant la date de détachement du dividende. Les dividendes encore estimés (date réelle pas encore connue) ne déclenchent pas d'alerte.
+
+Cette alerte est gratuite pour tous les comptes.
+
+---
+
 # Historique des dividendes
 
 Le bouton **Historique** permet de :
@@ -106,6 +119,8 @@ La page présente notamment :
 - Peut-on connaître les dividendes à recevoir ?
 - Peut-on consulter les dividendes déjà reçus ?
 - Peut-on voir les prochains dividendes ?
+- Suis-je prévenu quand un dividende est versé ?
+- L'email de dividende est-il gratuit ?
 - Peut-on filtrer par portefeuille ?
 - Peut-on exporter l'historique ?
 - L'historique des dividendes est-il gratuit ?

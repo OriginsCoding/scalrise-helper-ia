@@ -21,7 +21,7 @@ L'abonnement **Scalrise Premium** débloque toutes les fonctionnalités de Scalr
 Les principaux avantages :
 
 - **Immobilier** : biens illimités, bail assisté (vide, meublé, mobilité) avec signature électronique, état des lieux avec photos, attestations et avis d'échéance, quittances illimitées sans filigrane et envoyées par email, revente d'un bien avec crédit, parcours immobilier complet.
-- **Bourse** : portefeuilles illimités, analytique des dividendes (rendement sur coût, croissance du dividende, capital récupéré), email le jour où un dividende tombe, parcours bourse complet.
+- **Bourse** : portefeuilles illimités, analytique des dividendes (rendement sur coût, croissance du dividende, capital récupéré), parcours bourse complet.
 - **Entreprenariat** : tableau de bord avec prévision de trésorerie, Orchestrateur de tâches, bilan des tâches et charge de travail, résumé hebdomadaire par email, plus de projets et de membres, CRM sans limite et factures sans filigrane, notes illimitées avec images.
 - **Outils** : QR codes dynamiques, Linktree sans limite de liens et statistiques détaillées, jusqu'à 10 roadmaps, exports de mockups sans filigrane, widgets OBS.
 - **Formations** : modules Premium inclus, et réduction sur les formations payantes selon l'ancienneté de l'abonnement.
@@ -66,10 +66,9 @@ Un **essai gratuit de 14 jours** est proposé sur toutes les formules.
 
 - **Portefeuilles** : gratuit = 2 portefeuilles. Premium = portefeuilles illimités.
 - **Analytique des dividendes** (Premium) : rendement sur coût (YoC), évolution année sur année, croissance du dividende (DGR), capital récupéré, analyse ligne par ligne.
-- **Email le jour du versement d'un dividende** (Premium).
 - **Explorateur** : nombre d'investisseurs Scalrise qui détiennent la valeur et badge Populaire (Premium).
 - **Parcours bourse** : premières étapes gratuites, partie avancée en Premium.
-- Gratuits pour tous : suivi des dividendes, explorateur Actions et ETF, simulateur de patrimoine.
+- Gratuits pour tous : suivi des dividendes, notification et email le jour où un dividende est versé, explorateur Actions et ETF, simulateur de patrimoine.
 
 ## Entreprenariat
 
