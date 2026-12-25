@@ -31,7 +31,7 @@ L'URL visible est :
 
 L'offre gratuite permet de :
 
-- créer un projet ;
+- créer jusqu'à **2 projets** ;
 - modifier un projet ;
 - supprimer un projet ;
 - créer des cartes ;
@@ -46,7 +46,7 @@ L'offre gratuite permet de :
 
 L'abonnement **Premium** débloque :
 
-- jusqu'à **10 projets** ;
+- un nombre de projets **illimité** ;
 - jusqu'à **10 membres par projet** ;
 - toutes les fonctionnalités collaboratives avancées.
 

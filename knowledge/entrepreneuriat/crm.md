@@ -1,16 +1,16 @@
 ---
-title: CRM : contacts, prospects, pipeline, devis et factures
+title: CRM : contacts, prospects, pipeline et devis
 module: entrepreneuriat
 route: /entrepreneurship/crm
 action_label: Ouvrir le CRM
 access: Menu latéral › Entreprenariat › carte CRM
 ---
 
-# CRM : contacts, prospects, pipeline, devis et factures
+# CRM : contacts, prospects, pipeline et devis
 
 ## Présentation
 
-Le **CRM** de Scalrise permet de gérer ses contacts professionnels, de suivre ses prospects et ses opportunités commerciales, de noter ses échanges, puis de faire ses devis et ses factures. Il est accessible depuis le module Entreprenariat (carte **CRM**).
+Le **CRM** de Scalrise permet de gérer ses contacts professionnels, de suivre ses prospects et ses opportunités commerciales, de noter ses échanges, puis de faire ses devis. Il est accessible depuis le module Entreprenariat (carte **CRM**).
 
 La page d'accueil du CRM propose les rubriques suivantes.
 
@@ -65,15 +65,13 @@ Le journal des échanges : **appels, e-mails, réunions, notes et tâches à fai
 
 ## Factures
 
-- **Créer une facture** : contact, affaire liée, date d'échéance, lignes de facturation, sous-total HT et total TTC ;
-- **Valider la facture**, puis l'**envoyer par e-mail** ou la télécharger en PDF ;
-- statuts : brouillon, envoyée, payée, en retard, annulée.
+Scalrise **ne crée plus de factures** : avec la facturation électronique obligatoire, elles se font dans l'outil de facturation habituel de l'utilisateur. Les factures déjà créées dans Scalrise restent consultables et téléchargeables en PDF.
 
 ---
 
 ## Tableau de bord du CRM
 
-Statistiques de l'activité commerciale : affaires gagnées et perdues, opportunités, tâches à venir, factures, devis en attente de signature.
+Statistiques de l'activité commerciale : affaires gagnées et perdues, opportunités, tâches à venir, devis en attente de signature.
 
 ---
 
@@ -85,7 +83,8 @@ Le **Guide CRM** explique ce qu'est un CRM et comment l'utiliser.
 
 ## Gratuit ou Premium
 
-En offre gratuite, le nombre de devis et de téléchargements PDF de factures est limité chaque mois. L'offre Premium donne un accès illimité.
+- **Offre gratuite** : 15 contacts, 5 opportunités, 1 pipeline et 1 devis par mois, avec un filigrane sur le PDF.
+- **Premium** : sans limite, devis sans filigrane, envoi d'e-mails de prospection et tableau de bord.
 
 ---
 
@@ -94,7 +93,7 @@ En offre gratuite, le nombre de devis et de téléchargements PDF de factures es
 - Comment ajouter un contact dans le CRM ?
 - Comment suivre mes prospects ?
 - Comment faire un devis ?
-- Comment créer et envoyer une facture ?
+- Peut-on créer une facture dans Scalrise ?
 - Qu'est-ce que le pipeline commercial ?
 - Le CRM est-il gratuit ?
 

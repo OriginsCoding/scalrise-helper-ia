@@ -22,7 +22,7 @@ Les principaux avantages :
 
 - **Immobilier** : biens illimités, bail assisté (vide, meublé, mobilité) avec signature électronique, état des lieux avec photos, attestations et avis d'échéance, quittances illimitées sans filigrane et envoyées par email, revente d'un bien avec crédit, parcours immobilier complet.
 - **Bourse** : portefeuilles illimités, analytique des dividendes (rendement sur coût, croissance du dividende, capital récupéré), parcours bourse complet.
-- **Entreprenariat** : tableau de bord avec prévision de trésorerie, Orchestrateur de tâches, bilan des tâches et charge de travail, résumé hebdomadaire par email, plus de projets et de membres, CRM sans limite et factures sans filigrane, notes illimitées avec images.
+- **Entreprenariat** : tableau de bord avec prévision de trésorerie, Orchestrateur de tâches, bilan des tâches et charge de travail, résumé hebdomadaire par email, projets illimités et plus de membres, CRM sans limite et devis sans filigrane, notes illimitées avec images.
 - **Outils** : QR codes dynamiques, Linktree sans limite de liens et statistiques détaillées, jusqu'à 10 roadmaps, exports de mockups sans filigrane, widgets OBS.
 - **Formations** : modules Premium inclus, et réduction sur les formations payantes selon l'ancienneté de l'abonnement.
 - **Scalia** : questions illimitées (5 par jour en offre gratuite).
@@ -76,8 +76,8 @@ Un **essai gratuit de 14 jours** est proposé sur toutes les formules.
 - **Orchestrateur de tâches** (Premium).
 - **Bilan des tâches et charge de travail** (Premium) : statistiques, tâches à réexaminer, charge Semaine / Mois.
 - **Résumé hebdomadaire par email** (Premium) : tâches à venir, en retard et terminées, dividendes à venir, avancée des projets et jours les plus productifs.
-- **Mes projets** : gratuit = 2 projets et 2 membres par projet. Premium = jusqu'à 10 projets et 10 membres par projet, modification du projet, suppression des colonnes par défaut, gestion des permissions des membres et cloche de notifications du projet.
-- **CRM** : gratuit = 15 contacts, 5 opportunités, 1 pipeline, 1 devis et 1 facture par mois, PDF avec filigrane. Premium = sans limite, étapes du pipeline personnalisables, devis et factures sans filigrane, envoi d'emails de prospection et tableau de bord.
+- **Mes projets** : gratuit = 2 projets et 2 membres par projet. Premium = projets illimités et jusqu'à 10 membres par projet, modification du projet, suppression des colonnes par défaut, gestion des permissions des membres et cloche de notifications du projet.
+- **CRM** : gratuit = 15 contacts, 5 opportunités, 1 pipeline, 1 devis par mois, PDF avec filigrane. Premium = sans limite, étapes du pipeline personnalisables, devis sans filigrane, envoi d'emails de prospection et tableau de bord.
 - **Notes et idées** : gratuit = 15 notes, 1 note publique, 3 liens entre notes et cartes mentales de 15 éléments. Premium = tout illimité, plus l'ajout d'images dans les notes.
 - Gratuits pour tous : Mes tâches, Mes habitudes, Mes objectifs.
 
