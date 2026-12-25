@@ -6,7 +6,7 @@ page_type: gestion-projets
 version: 1.0
 source: captures d'écran Scalrise
 action_label: Ouvrir mes projets
-access: Menu latéral › Entreprenariat › carte Mes projets
+access: Menu latéral › Entrepreneuriat › carte Mes projets
 ---
 
 # Mes projets
@@ -321,4 +321,4 @@ Scalia ne doit jamais inventer ces fonctionnalités.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat** › carte **Mes projets**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat** › carte **Mes projets**.

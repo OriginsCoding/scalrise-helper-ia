@@ -3,7 +3,7 @@ title: Mes tâches
 module: entrepreneuriat
 route: /tasks
 action_label: Ouvrir mes tâches
-access: Menu latéral › Tâches (ou Entreprenariat › carte Gérer mes tâches)
+access: Menu latéral › Tâches (ou Entrepreneuriat › carte Gérer mes tâches)
 follow_up:
   - Comment programmer des tâches récurrentes mensuelles ?
   - Comment voir les statistiques de mes tâches ?
@@ -367,4 +367,4 @@ La review hebdomadaire est réservée aux membres Premium.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Tâches** (ou **Entreprenariat** › carte **Gérer mes tâches**).
+- Depuis le menu : Menu latéral › **Tâches** (ou **Entrepreneuriat** › carte **Gérer mes tâches**).

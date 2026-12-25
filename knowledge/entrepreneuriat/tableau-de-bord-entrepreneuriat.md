@@ -1,12 +1,12 @@
 ---
-title: Tableau de bord Entreprenariat
+title: Tableau de bord Entrepreneuriat
 module: entrepreneuriat
 route: /entrepreneurship/dashboard
 action_label: Ouvrir le tableau de bord
-access: Menu latéral › Entreprenariat › carte Tableau de bord
+access: Menu latéral › Entrepreneuriat › carte Tableau de bord
 ---
 
-# Tableau de bord Entreprenariat
+# Tableau de bord Entrepreneuriat
 
 ## Présentation
 
@@ -31,7 +31,7 @@ Au mois ou à l'année, avec la comparaison à la période précédente :
 
 - **Évolution du CA** : graphique du chiffre d'affaires.
 - **Pipeline commercial** : affaires par étape et valeur totale du pipeline.
-- **Tâches Entreprenariat** en cours.
+- **Tâches Entrepreneuriat** en cours.
 - **Objectifs actifs**.
 - **Trésorerie prévisionnelle**.
 - **Top clients**.
@@ -47,4 +47,4 @@ Au mois ou à l'année, avec la comparaison à la période précédente :
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat** › carte **Tableau de bord**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat** › carte **Tableau de bord**.

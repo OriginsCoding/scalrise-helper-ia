@@ -6,7 +6,7 @@ page_type: automatisation
 version: 1.0
 source: captures d'écran Scalrise
 action_label: Ouvrir l’Orchestrateur de tâches
-access: Menu latéral › Entreprenariat › carte Orchestrateur de tâches
+access: Menu latéral › Entrepreneuriat › carte Orchestrateur de tâches
 ---
 
 # Orchestrateur de tâches
@@ -282,4 +282,4 @@ Scalia ne doit pas inventer ces informations.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat** › carte **Orchestrateur de tâches**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat** › carte **Orchestrateur de tâches**.

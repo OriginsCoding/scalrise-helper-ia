@@ -5,8 +5,8 @@ route: /entrepreneurship
 page_type: hub
 version: 1.0
 source: capture d'écran Scalrise
-action_label: Ouvrir l’Entreprenariat
-access: Menu latéral › Entreprenariat
+action_label: Ouvrir l’Entrepreneuriat
+access: Menu latéral › Entrepreneuriat
 follow_up:
   - Comment créer un projet avec un tableau Kanban ?
   - Comment créer une tâche avec une échéance ?
@@ -277,4 +277,4 @@ Scalia ne doit pas inventer ces informations.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat**.

@@ -6,7 +6,7 @@ page_type: productivite
 version: 1.0
 source: captures d'écran Scalrise
 action_label: Ouvrir le Focus Workspace
-access: Menu latéral › Outils › carte Focus Workspace (ou Entreprenariat › carte Focus Workspace)
+access: Menu latéral › Outils › carte Focus Workspace (ou Entrepreneuriat › carte Focus Workspace)
 ---
 
 # Focus Workspace
@@ -190,4 +190,4 @@ Scalia ne doit pas inventer ces informations.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Outils** › carte **Focus Workspace** (ou **Entreprenariat** › carte **Focus Workspace**).
+- Depuis le menu : Menu latéral › **Outils** › carte **Focus Workspace** (ou **Entrepreneuriat** › carte **Focus Workspace**).

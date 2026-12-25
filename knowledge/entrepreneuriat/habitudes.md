@@ -3,7 +3,7 @@ title: Mes habitudes
 module: entrepreneuriat
 route: /habits
 action_label: Ouvrir mes habitudes
-access: Menu latéral › Habitudes (ou Entreprenariat › carte Gérer mes habitudes)
+access: Menu latéral › Habitudes (ou Entrepreneuriat › carte Gérer mes habitudes)
 follow_up:
   - Comment créer une tâche avec une échéance ?
   - Quelle est la différence entre un objectif de résultat et un objectif d'action ?
@@ -233,4 +233,4 @@ Le module Habitudes est entièrement gratuit.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Habitudes** (ou **Entreprenariat** › carte **Gérer mes habitudes**).
+- Depuis le menu : Menu latéral › **Habitudes** (ou **Entrepreneuriat** › carte **Gérer mes habitudes**).

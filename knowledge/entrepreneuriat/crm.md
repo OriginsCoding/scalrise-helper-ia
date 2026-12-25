@@ -3,14 +3,14 @@ title: CRM : contacts, prospects, pipeline et devis
 module: entrepreneuriat
 route: /entrepreneurship/crm
 action_label: Ouvrir le CRM
-access: Menu latéral › Entreprenariat › carte CRM
+access: Menu latéral › Entrepreneuriat › carte CRM
 ---
 
 # CRM : contacts, prospects, pipeline et devis
 
 ## Présentation
 
-Le **CRM** de Scalrise permet de gérer ses contacts professionnels, de suivre ses prospects et ses opportunités commerciales, de noter ses échanges, puis de faire ses devis. Il est accessible depuis le module Entreprenariat (carte **CRM**).
+Le **CRM** de Scalrise permet de gérer ses contacts professionnels, de suivre ses prospects et ses opportunités commerciales, de noter ses échanges, puis de faire ses devis. Il est accessible depuis le module Entrepreneuriat (carte **CRM**).
 
 La page d'accueil du CRM propose les rubriques suivantes.
 
@@ -99,4 +99,4 @@ Le **Guide CRM** explique ce qu'est un CRM et comment l'utiliser.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat** › carte **CRM**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat** › carte **CRM**.

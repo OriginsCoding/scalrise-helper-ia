@@ -16,13 +16,13 @@ follow_up:
 
 ## En résumé
 
-L'abonnement **Scalrise Premium** débloque toutes les fonctionnalités de Scalrise et lève les limites de l'offre gratuite, dans tous les modules : Immobilier, Bourse, Entreprenariat, Outils et Scalia.
+L'abonnement **Scalrise Premium** débloque toutes les fonctionnalités de Scalrise et lève les limites de l'offre gratuite, dans tous les modules : Immobilier, Bourse, Entrepreneuriat, Outils et Scalia.
 
 Les principaux avantages :
 
 - **Immobilier** : biens illimités, bail assisté (vide, meublé, mobilité) avec signature électronique, état des lieux avec photos, attestations et avis d'échéance, quittances illimitées sans filigrane et envoyées par email, revente d'un bien avec crédit, parcours immobilier complet.
 - **Bourse** : portefeuilles illimités, analytique des dividendes (rendement sur coût, croissance du dividende, capital récupéré), parcours bourse complet.
-- **Entreprenariat** : tableau de bord avec prévision de trésorerie, Orchestrateur de tâches, bilan des tâches et charge de travail, résumé hebdomadaire par email, projets illimités et plus de membres, CRM sans limite et devis sans filigrane, notes illimitées avec images.
+- **Entrepreneuriat** : tableau de bord avec prévision de trésorerie, Orchestrateur de tâches, bilan des tâches et charge de travail, résumé hebdomadaire par email, projets illimités et plus de membres, CRM sans limite et devis sans filigrane, notes illimitées avec images.
 - **Outils** : QR codes dynamiques, Linktree sans limite de liens et statistiques détaillées, jusqu'à 10 roadmaps, exports de mockups sans filigrane, widgets OBS.
 - **Formations** : modules Premium inclus, et réduction sur les formations payantes selon l'ancienneté de l'abonnement.
 - **Scalia** : questions illimitées (5 par jour en offre gratuite).
@@ -70,7 +70,7 @@ Un **essai gratuit de 14 jours** est proposé sur toutes les formules.
 - **Parcours bourse** : premières étapes gratuites, partie avancée en Premium.
 - Gratuits pour tous : suivi des dividendes, notification et email le jour où un dividende est versé, explorateur Actions et ETF, simulateur de patrimoine.
 
-## Entreprenariat
+## Entrepreneuriat
 
 - **Tableau de bord** (Premium) : prévision de trésorerie, meilleurs clients.
 - **Orchestrateur de tâches** (Premium).

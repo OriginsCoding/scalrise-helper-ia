@@ -6,7 +6,7 @@ priority: critical
 version: 1.0
 route: /entrepreneurship/task-orchestrator
 action_label: Ouvrir l’Orchestrateur de tâches
-access: Menu latéral › Entreprenariat › carte Orchestrateur de tâches
+access: Menu latéral › Entrepreneuriat › carte Orchestrateur de tâches
 follow_up:
   - Comment programmer des tâches récurrentes mensuelles ?
   - Que permet l'abonnement ?
@@ -39,4 +39,4 @@ Cette règle doit toujours être mentionnée lorsqu'un utilisateur demande si l'
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat** › carte **Orchestrateur de tâches**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat** › carte **Orchestrateur de tâches**.

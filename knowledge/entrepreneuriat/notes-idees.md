@@ -3,7 +3,7 @@ title: Notes & idées
 module: entrepreneuriat
 route: /entrepreneurship/notes
 action_label: Ouvrir Notes & Idées
-access: Menu latéral › Entreprenariat › carte Notes & Idées
+access: Menu latéral › Entrepreneuriat › carte Notes & Idées
 follow_up:
   - Comment créer un projet avec un tableau Kanban ?
   - Comment créer une tâche avec une échéance ?
@@ -296,4 +296,4 @@ Les cartes mentales sont disponibles dans la version gratuite.
 
 ## Chemin d'accès
 
-- Depuis le menu : Menu latéral › **Entreprenariat** › carte **Notes & Idées**.
+- Depuis le menu : Menu latéral › **Entrepreneuriat** › carte **Notes & Idées**.
